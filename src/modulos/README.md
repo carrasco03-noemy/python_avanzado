@@ -29,7 +29,7 @@ def resta(a,b):
     return a-b
 ```
 
-2. `main.py`
+`main.py`
 
 ```python
 import matematicas 
@@ -38,3 +38,24 @@ import matematicas
 
 matematicas.resta(5,8)
 ```
+
+## 3. importar solo lo necesario (from ... import)
+
+a veces es necesario importar solo una parte del modulo, esto se usa cuando deseamos utilizar partes especificas de un modulo. para esto usamos from nombre_modulo import parte_especifica
+matematicas.py
+
+```python
+def resta(a,b):
+    return a-b
+def suma(a+b):
+    return a+b
+PI=3.1415
+
+main.py
+python
+from matematicas import PI
+```
+
+## PAQUETES (Carpetas de modulos)
+
+Cuando el proyecto empieza a crecer los modulos se ordenan en carpetas.
